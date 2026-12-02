@@ -1,0 +1,12 @@
+{
+  "dataset_hash": "0x14389d12eebb0b02b7680ff137e1212d8ad63ed2cdc0d727e676560964d80ff5",
+  "contributor_id": "student_001",
+  "dataset_name": "multi_file_dataset",
+  "version": "1.0",
+  "size_bytes": 329,
+  "files": [
+    "train_1.jsonl",
+    "train_2.jsonl",
+    "val.jsonl"
+  ]
+}
