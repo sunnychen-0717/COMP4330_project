@@ -20,7 +20,7 @@ print("載入 Tokenizer...")
 tokenizer = AutoTokenizer.from_pretrained(MODEL_ID)
 tokenizer.pad_token = tokenizer.eos_token
 
-# 測試問題（取自你的 train_2.jsonl）
+# 測試問題
 prompt = "### Instruction:\nWhat is the capital of Japan?\n\n### Response:\n"
 
 def generate_response(model, prompt_text, max_new_tokens=50):
