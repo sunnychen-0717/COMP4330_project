@@ -15,9 +15,15 @@ This project is going to build a system which uses blockchain to be the security
 
 Project file intro:  
 Data Layer  
--train_data.jsonl: This is the raw data used for fine-tuning the Llama model. It is in JSONL format (where each line is a separate JSON object) and contains an "instruction" (question) and an "output" (answer)  
+-train_1.jsonl, train_2.jsonl: This is the raw data used for fine-tuning the Llama model. It is in JSONL format (where each line is a separate JSON object) and contains an "instruction" (question) and an "output" (answer)  
+-val.jsonl: This is the validation data for check the tempering, but do not participate fine-tuneing to the model  
+-train_huge.jsonl: This is another raw data for testing system scalability, check the overhead statistic    
 -hash_dataset.py: Read "train_data.jsonl", calculate a unique hash value (e.g., `0xb69756...`) using the SHA-256 algorithm, and package this hash value along with information such as the contributor ID and dataset version into a file named "dataset_metadata.json".  
+-generate_large_dataset.py: Used to generate train_huge.jsonl file to check overhead  
+-inference.py: Check our fine-tuned ai result  
 -dataset_metadata.json(Auto generate): This is the file generated after running "hash_dataset.py". It contains metadata such as "dataset_hash", "contributor_id", and "version". 
+
+
 
 Blockchain Layer  
 -DatasetProvenance.sol:This is a snippet of Solidity code. It defines a data structure called "Record" and provides two main functions:  
